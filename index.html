@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Login Info</legend>
+    <form>
+        <label>User Name</label><br>
+        <input type="text"><br>
+        <label>password</label><br>
+        <input type="password"><br>
+        <label>Email</label><br>
+        <input type="email" placeholder="emample:Ahemed@gmail.com"><br>
+        <button type="submit">login</button>
+        <button type="reset">cancel</button>
+
+    </form>
+    </fieldset>
+
+    <fieldset>
+        <legend>Other info</legend>
+<form>
+<label>Age</label>
+<input type="number" min="1" max="120"><br>
+<label>Range</label>
+<input type="range" min="1" max="100" value="20"
+oninput="this.nextElementSibling.value=this.value">
+<output>20</output><br>
+<label>choose color</label><br>
+<input type="color"><br>
+<label>file</label><br>
+<input type="file" multiple><br>
+<label>Time</label><br>
+<input type="time"><br>
+<label>date</label><br>
+<input type="date"><br>
+<label>date & Time</label><br>
+<input type="datetime-local"><br>
+<label>best subject</label><br>
+<input type="checkbox">Database<br>
+<input type="checkbox">oop<br>
+<input type="checkbox" checked>network<br>
+<label>Type</label><br>
+<input type="radio" name="type"> Male
+<input type="radio" name="type"> Female<br>
+<label>Web Design</label><br>
+<select>
+<option>HTML</option>
+<option>CSS</option>
+<option>JS</option>
+</select><br>
+<label>Comment</label><br>
+<textarea cols="50" rows="10"></textarea>
+<fieldset>
+    <legend>Media</legend>
+    <video controls autoplay muted>
+        <source src="video/movie.mp4">
+    </video>
+    <audio controls>
+        <source src="video/sound.mp3">
+    </audio>
+</fieldset>
+</form> 
+    </fieldset>
+</body>
+</html>
